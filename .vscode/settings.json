@@ -1,0 +1,48 @@
+{
+  "workbench.iconTheme": "material-icon-theme",
+  "editor.formatOnSave": true,
+  "editor.defaultFormatter": "esbenp.prettier-vscode",
+  "github.copilot.enable": {
+    "*": false,
+    "plaintext": false,
+    "markdown": false,
+    "scminput": false
+  },
+  "terminal.integrated.defaultProfile.windows": "Command Prompt",
+  "editor.codeActionsOnSave": {
+    "source.fixAll.eslint": "explicit"
+  },
+
+  "git.autofetch": true,
+  "security.workspace.trust.untrustedFiles": "open",
+  "monica-code.enableTabAutocomplete": false,
+  "workbench.editor.enablePreview": false,
+  "javascript.updateImportsOnFileMove.enabled": "never",
+  "git.enableSmartCommit": true,
+  "geminicodeassist.inlineSuggestions.enableAuto": false,
+  "files.autoSave": "afterDelay",
+  "geminicodeassist.displayInlineContextHint": false,
+  "chat.checkpoints.showFileChanges": true,
+  "gitlens.ai.model": "vscode",
+  "gitlens.ai.vscode.model": "copilot:gpt-4.1",
+  "workbench.secondarySideBar.defaultVisibility": "hidden",
+  "liveServer.settings.donotVerifyTags": true,
+  "liveServer.settings.donotShowInfoMsg": true,
+  "sonarlint.automaticAnalysis": true,
+  "editor.formatOnSaveMode": "file",
+  "html.format.enable": false,
+  "files.eol": "\n",
+  "files.trimTrailingWhitespace": true,
+  "files.insertFinalNewline": true,
+  "prettier.enable": true,
+  "prettier.requireConfig": false,
+  "[html]": {
+    "editor.defaultFormatter": "esbenp.prettier-vscode"
+  },
+  "[javascript]": {
+    "editor.defaultFormatter": "esbenp.prettier-vscode"
+  },
+  "[json]": {
+    "editor.defaultFormatter": "esbenp.prettier-vscode"
+  }
+}
